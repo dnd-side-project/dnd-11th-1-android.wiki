@@ -38,7 +38,15 @@
 ```
 
 ## 2. Git branch strategy
-- Git Flow
+<img src="https://github.com/user-attachments/assets/58ce0df4-72f5-4b45-a780-a4068b4102ff" width="600">
+
+* release : 배포
+* develop : 메인
+* feature : 기능 개발
+* bugfix : 오류 수정
+* hotfix : 긴급 수정
+* refactor : 리팩토링
+
 
 ## 3. Coding convention
 - Kotlin Coding Convention
