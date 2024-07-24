@@ -62,4 +62,4 @@
 ```
 
 ## 4. 모듈 구조
-<img width="600" alt="멀티 모듈 구조" src="https://github.com/user-attachments/assets/309072cd-632d-4f12-b84f-5d70736dc562">
+<img width="576" alt="프로젝트 모듈 구조" src="https://github.com/user-attachments/assets/bfc4148b-4bae-4ce5-859b-5ed08e197ee3">
