@@ -1,6 +1,6 @@
 # 메이트립 Wiki
 
-## 프로젝트 세팅
+## 1. 프로젝트 세팅
 1. 아키텍쳐 : MVI, Clean Architecture, Multi Module, DI(hilt)
 2. 라이브러리
     1. 네트워크 통신 - Retrofit
@@ -11,7 +11,7 @@
 3. 최소 버전 - 26 (Android), Gradle 8.6
 
 
-## 브랜치 전략
+## 2. 브랜치 전략
 <img src="https://github.com/user-attachments/assets/58ce0df4-72f5-4b45-a780-a4068b4102ff" width="600">
 
 * release : 배포
@@ -22,7 +22,7 @@
 * refactor : 리팩토링
 
 
-## 커밋 컨벤션
+## 3. 커밋 컨벤션
 ```kotlin
 # 제목은 최대 50글자까지 아래에 작성: ex) feat: Add Key mapping  
 
@@ -61,5 +61,5 @@
 #   ex) Fixes: #47 Related to: #32, #21  
 ```
 
-## 모듈 구조
+## 4. 모듈 구조
 <img width="600" alt="멀티 모듈 구조" src="https://github.com/user-attachments/assets/309072cd-632d-4f12-b84f-5d70736dc562">
