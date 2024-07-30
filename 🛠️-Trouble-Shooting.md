@@ -10,3 +10,4 @@
 ```
 
 ## 블로그 바로가기
+[[Android] Multi-Module로 작업 시 개별 Module에서 Preview가 안 보이는 문제](https://inblog.ai/code-with-me/android-studio-orgjetbrainskotlinbackendcommonbackendexception-backend-internal-error-exception-during-ir-lowering-24952?traffic_type=internal)
