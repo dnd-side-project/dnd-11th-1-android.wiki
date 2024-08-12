@@ -2,25 +2,25 @@
 * Kotlin
 
 ### Frameworks
-* Android Jetpack, Hilt
+* Android Jetpack
+* Hilt
 
 ### Libraries
-* Retrofit
 * Coil
 * Retrofit
-* Coroutine
-* FCM
+* Coroutines
+* FCM (Firebase Cloud Messaging)
 * Kakao SDK
 
 ### Architecture
-* MVI
+* MVI (Model-View-Intent)
 * Clean Architecture
-* Multi Module
+* Multi-Module Architecture
 
 ### Tools
 * Android SDK 26
 * Gradle 8.6
 
-### Test
-* Junit
-* Mock
+### Testing
+* JUnit
+* Mockito
