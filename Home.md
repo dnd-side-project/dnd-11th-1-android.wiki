@@ -29,6 +29,7 @@
 <br />
 
 ## ✍🏻 프로젝트 개요
+![표지](https://github.com/user-attachments/assets/ab1b3967-6784-4a4b-a3d3-b77973347c8e)
 
 
 ## ⛏️ 핵심 기능
