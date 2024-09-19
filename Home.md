@@ -34,10 +34,10 @@
 ## ⛏️ 핵심 기능
 
 
-## ⚙️기술 스택
-
-
-## ⛪️ 아키텍처
-
+## ⚙️기술스택 및 아키텍처
+![안드 기술스택-1](https://github.com/user-attachments/assets/1e907775-d466-49b1-bff7-92cc4189ee20)
+![안드 기술스택](https://github.com/user-attachments/assets/9c485a12-0c3b-4b42-86d3-f5d7db65a3cf)
 
 ## 👋 팀원 소개
+![구성원](https://github.com/user-attachments/assets/8afc1565-4177-4ca2-a224-0083ff7135ea)
+
