@@ -7,6 +7,8 @@
   <a href="https://www.figma.com/design/XSbxTlqdxABImKvKWAnsda/%EC%97%AC%ED%96%89-%EB%A9%94%EC%9D%B4%ED%8A%B8?node-id=19-5&t=tHCoOWQBjfgDs21B-0">figma</a> 
   &nbsp; | &nbsp;
  <a href="https://github.com/dnd-side-project/dnd-11th-1-android/wiki/%F0%9F%9B%A0%EF%B8%8F-Trouble-Shooting">개발 일지</a>
+  &nbsp; | &nbsp;
+ <a href="https://dnd.ac/reviews?position=Android%20Developer">DND 후기</a>
 </p>
 
 <div align=center>
