@@ -14,12 +14,11 @@
 
 ### Architecture
 * MVI (Model-View-Intent)
-* Clean Architecture
 * Multi-Module Architecture
 
 ### Tools
 * Android SDK 26
-* Gradle 8.6
+* Gradle 8.12
 
 ### Testing
 * JUnit
